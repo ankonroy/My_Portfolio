@@ -10,7 +10,7 @@ function toggleSideMenu() {
 // TYPING ANIMATION
 
 var typed = new Typed("#element", {
-    strings: ["Frontend Developer", "Programmer", "Problem Solver"],
+    strings: ["Full Stack Developer", "Programmer", "Problem Solver"],
     typeSpeed: 50,
     loop: true,
 });

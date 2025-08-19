@@ -89,23 +89,38 @@
     } */
 
     /* ABOUT CONTAINER */
-
+    
     #about {
         background: #ccc;
     }
-
+    
     #about .skill,
     #about .description {
         width: 100%;
     }
-
+    
     #about .description {
         margin-top: 50px;
     }
-
+    
     #about .container {
         flex-direction: column;
     }
+    
+    /* CONTACT SECTION */
+
+    @media (max-width: 768px) {
+        .contact-section .col.span_1_of_2 {
+            width: 100%;
+            float: none;
+            margin-bottom: 20px;
+        }
+
+        .contact-section {
+            padding: 60px 0;
+        }
+    }
+    
 }
 
 @media screen and (max-width: 640px) {
