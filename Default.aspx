@@ -29,6 +29,7 @@
                         <li class="items"><a class="text-white text-decoration-none" href="#home">Home</a></li>
                         <li class="items"><a class="text-white text-decoration-none" href="#about">About</a></li>
                         <li class="items"><a class="text-white text-decoration-none" href="#portfolio">Portfolio</a></li>
+                        <li class="items"><a class="text-white text-decoration-none" href="#contact">Contact</a></li>
                         <li class="items"><a class="text-white text-decoration-none" href="#resume">Resume</a></li>
                     </ul>
                 </div>
@@ -37,6 +38,7 @@
                         <a class="text-white text-decoration-none" onclick="toggleSideMenu()" href="#home">Home</a>
                         <a class="text-white text-decoration-none" onclick="toggleSideMenu()" href="#about">About</a>
                         <a class="text-white text-decoration-none" onclick="toggleSideMenu()" href="#portfolio">Portfolio</a>
+                        <a class="text-white text-decoration-none" onclick="toggleSideMenu()" href="#contact">Contact</a>
                         <a class="text-white text-decoration-none" onclick="toggleSideMenu()" href="#resume">Resume</a>
                     </div>
                 </div>
@@ -213,7 +215,7 @@
                 <h2 class="fw-semibold">RESUME</h2>
                 <div class="underline bg-primary m-auto my-4"></div>
                 <p>Download my resume</p>
-                <asp:HyperLink ID="hlResume" runat="server" CssClass="btn btn-outline-primary" NavigateUrl="files/MyResume.pdf" Text="Download" Target="_blank"></asp:HyperLink>
+                <asp:HyperLink ID="hlResume" runat="server" CssClass="btn btn-outline-primary" NavigateUrl="files/My Resume.pdf" Text="Download" Target="_blank"></asp:HyperLink>
             </div>
         </footer>
     </form>
